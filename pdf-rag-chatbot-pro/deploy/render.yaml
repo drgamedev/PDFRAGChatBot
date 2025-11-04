@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: pdf-rag-chatbot-pro-api
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.server:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: EMBEDDINGS_PROVIDER
+        value: openai
+      - key: LLM_PROVIDER
+        value: openai
+      - key: ENABLE_RERANK
+        value: "false"
+  - type: web
+    name: pdf-rag-chatbot-pro-ui
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app/main.py --server.port $PORT --server.address 0.0.0.0
+    envVars:
+      - key: BACKEND_URL
+        value: https://pdf-rag-chatbot-pro-api.onrender.com
+      - key: ADMIN_PASSWORD
+        sync: false

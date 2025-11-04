@@ -1,0 +1,23 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "name": "pdf-rag-chatbot-pro",
+  "plugins": [],
+  "deployments": {
+    "backend": {
+      "source": "./",
+      "build": "pip install -r requirements.txt",
+      "start": "uvicorn backend.server:app --host 0.0.0.0 --port $PORT",
+      "env": {
+        "ADMIN_PASSWORD": "change-me",
+        "OPENAI_API_KEY": "",
+        "EMBEDDINGS_PROVIDER": "openai",
+        "LLM_PROVIDER": "openai"
+      }
+    },
+    "streamlit": {
+      "source": "./",
+      "build": "pip install -r requirements.txt",
+      "start": "BACKEND_URL=https://pdf-rag-chatbot-pro-production.up.railway.app streamlit run app/main.py --server.port $PORT --server.address 0.0.0.0"
+    }
+  }
+}

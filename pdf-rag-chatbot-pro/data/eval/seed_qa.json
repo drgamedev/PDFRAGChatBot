@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What does the StellarCorp handbook cover?",
+    "expected": "The handbook highlights PTO, security, and onboarding essentials",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "How many days of PTO are available each year?",
+    "expected": "15 days of paid time off with rollover support",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "What is required for security according to the handbook?",
+    "expected": "Employees must use MFA and complete quarterly training",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "Summarize the onboarding essentials mentioned in the handbook.",
+    "expected": "The handbook introduces PTO, security expectations, and onboarding essentials",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "Does the company allow PTO rollover?",
+    "expected": "Yes, PTO includes rollover support",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "What should employees report within 30 minutes?",
+    "expected": "Employees should report phishing within 30 minutes",
+    "doc_refs": ["security_guide.pdf"]
+  },
+  {
+    "question": "What is always required for access according to the security guide?",
+    "expected": "Always wear your badge and enable MFA",
+    "doc_refs": ["security_guide.pdf"]
+  },
+  {
+    "question": "Give a short PTO policy summary.",
+    "expected": "Employees receive 15 PTO days annually with rollover",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "Which training cadence is listed in the handbook?",
+    "expected": "Quarterly security training is required",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "List the two primary security actions in the quick guide.",
+    "expected": "Wear your badge, enable MFA, and report phishing quickly",
+    "doc_refs": ["security_guide.pdf"]
+  },
+  {
+    "question": "What does the handbook welcome employees to?",
+    "expected": "Welcome to the StellarCorp employee handbook",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "How soon must phishing be reported?",
+    "expected": "Within 30 minutes",
+    "doc_refs": ["security_guide.pdf"]
+  },
+  {
+    "question": "What guides cover onboarding essentials?",
+    "expected": "The StellarCorp employee handbook covers onboarding essentials",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "What does the security guide remind employees about badges?",
+    "expected": "Always wear your badge",
+    "doc_refs": ["security_guide.pdf"]
+  },
+  {
+    "question": "What quick guide is provided for security?",
+    "expected": "StellarCorp Security Quick Guide",
+    "doc_refs": ["security_guide.pdf"]
+  },
+  {
+    "question": "What does the handbook say about security training frequency?",
+    "expected": "Security training occurs quarterly",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "What document lists MFA requirements?",
+    "expected": "The handbook highlights MFA requirements",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "Describe the quick response required for phishing.",
+    "expected": "Phishing must be reported within 30 minutes",
+    "doc_refs": ["security_guide.pdf"]
+  },
+  {
+    "question": "State the PTO allocation policy.",
+    "expected": "15 days of paid time off with rollover",
+    "doc_refs": ["handbook.pdf"]
+  },
+  {
+    "question": "What two areas does the handbook highlight besides PTO?",
+    "expected": "Security and onboarding essentials",
+    "doc_refs": ["handbook.pdf"]
+  }
+]

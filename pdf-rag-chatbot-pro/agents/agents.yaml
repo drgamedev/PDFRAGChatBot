@@ -1,0 +1,21 @@
+version: 1
+agents:
+  - name: IndexerAgent
+    schedule: "manual"
+    tasks:
+      - ingest_path: "data/sample"
+      - ingest_path: "data/uploads"
+  - name: EvalAgent
+    schedule: "manual"
+    tasks:
+      - eval_index: "data/indices"
+      - eval_qas: "data/eval/seed_qa.json"
+  - name: MaintenanceAgent
+    schedule: "manual"
+    tasks:
+      - prune_vectors: true
+      - rotate_logs: true
+      - smoke_test_chat: "What is the onboarding PTO policy?"
+      - verify_env:
+          - OPENAI_API_KEY
+          - ADMIN_PASSWORD
