@@ -1,9 +1,17 @@
 from __future__ import annotations
 
 import os
+import sys
+from pathlib import Path
 
 import requests
 import streamlit as st
+
+
+# Ensure the project root is on the Python path when executed via Streamlit.
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.append(str(PROJECT_ROOT))
 
 from app import components
 from backend.models.schemas import ChatRequest, ChatResponse, Citation, IngestResponse
