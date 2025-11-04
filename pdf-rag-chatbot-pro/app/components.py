@@ -1,12 +1,15 @@
 from __future__ import annotations
 
+from pathlib import Path
+
 import streamlit as st
 
 from backend.models.schemas import Citation
 
 
-def load_custom_css(path: str = "app/styles.css") -> None:
-    with open(path, "r", encoding="utf-8") as handle:
+def load_custom_css(path: str | None = None) -> None:
+    css_path = Path(path) if path else Path(__file__).resolve().parent / "styles.css"
+    with css_path.open("r", encoding="utf-8") as handle:
         st.markdown(f"<style>{handle.read()}</style>", unsafe_allow_html=True)
 
 
